@@ -2,20 +2,22 @@
 
 📍 **Hangzhou, China** | 🚢 **AI Company** | 🧙 **Growth Hacker**
 
-- 🤖 Building AI Agents for Digital Marketing
-- 💬 Feel free to ask me about `Jeff`
+- 🤖 Building AI Agents for Growth
 - 📫 Email: qiangqiangli1993@gmail.com
 - 💬 WeChat: `oqqsmile`
 - 📚 Blog: [BYSocket](https://bysocket.com/)
+- 🔬 AEO Lab: [aeolab.net](https://aeolab.net/)
 
 ## 🌱 Currently Open-Sourcing
 
-- **[saas-seo-playbook](https://github.com/JeffLi1993/saas-seo-playbook)**  
-  A practical SEO playbook for AI tool sites and SaaS websites, written as a systems approach rather than scattered tips.
+- **[aeo-prompt-research](https://github.com/JeffLi1993/aeo-prompt-research)**  
+  Discover what people ask AI and how AI searches. Skill, MCP & CLI. [Try it online → promptresearch.online](https://promptresearch.online/)
 
 - **[open-growth-skills](https://github.com/JeffLi1993/open-growth-skills)**  
-  Turning everyday growth work and hands-on experience into reusable Agent Skills.  
-  Starting with `chatgpt-fanout-queries`, with more GEO, content, and growth Skills to come.
+  Reusable Agent Skills for SEO, GEO, and growth.
+
+- **[saas-seo-playbook](https://github.com/JeffLi1993/saas-seo-playbook)**  
+  A practical SEO playbook for AI tools and SaaS.
 
 ## GitHub Activity
 
